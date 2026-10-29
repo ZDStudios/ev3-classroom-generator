@@ -1,0 +1,4829 @@
+{
+ "ev3control_stop": {
+  "shape": "command",
+  "label": "stop [STOP_OPTION]",
+  "args": {
+   "STOP_OPTION": {
+    "default": "program",
+    "kind": "field",
+    "values": [
+     {
+      "value": "all stacks",
+      "text": "all stacks"
+     },
+     {
+      "value": "this stack",
+      "text": "this stack"
+     },
+     {
+      "value": "program",
+      "text": "and exit program"
+     }
+    ]
+   }
+  }
+ },
+ "ev3control_stopOtherStacks": {
+  "shape": "command",
+  "label": "stop other stacks",
+  "args": {}
+ },
+ "ev3display_displayClear": {
+  "shape": "command",
+  "label": "clear display",
+  "args": {}
+ },
+ "ev3display_displayImage": {
+  "shape": "command",
+  "label": "display [IMAGE]",
+  "args": {
+   "IMAGE": {
+    "default": "Neutral",
+    "kind": "field",
+    "values": [
+     {
+      "value": "Big smile",
+      "text": "Big smile"
+     },
+     {
+      "value": "Heart large",
+      "text": "Heart large"
+     },
+     {
+      "value": "Heart small",
+      "text": "Heart small"
+     },
+     {
+      "value": "Mouth 1 open",
+      "text": "Mouth 1 open"
+     },
+     {
+      "value": "Mouth 1 shut",
+      "text": "Mouth 1 shut"
+     },
+     {
+      "value": "Mouth 2 open",
+      "text": "Mouth 2 open"
+     },
+     {
+      "value": "Mouth 2 shut",
+      "text": "Mouth 2 shut"
+     },
+     {
+      "value": "Sad",
+      "text": "Sad"
+     },
+     {
+      "value": "Sick",
+      "text": "Sick"
+     },
+     {
+      "value": "Smile",
+      "text": "Smile"
+     },
+     {
+      "value": "Swearing",
+      "text": "Swearing"
+     },
+     {
+      "value": "Talking",
+      "text": "Talking"
+     },
+     {
+      "value": "Wink",
+      "text": "Wink"
+     },
+     {
+      "value": "ZZZ",
+      "text": "ZZZ"
+     },
+     {
+      "value": "Angry",
+      "text": "Angry"
+     },
+     {
+      "value": "Awake",
+      "text": "Awake"
+     },
+     {
+      "value": "Black eye",
+      "text": "Black eye"
+     },
+     {
+      "value": "Bottom left",
+      "text": "Bottom left"
+     },
+     {
+      "value": "Bottom right",
+      "text": "Bottom right"
+     },
+     {
+      "value": "Crazy 1",
+      "text": "Crazy 1"
+     },
+     {
+      "value": "Crazy 2",
+      "text": "Crazy 2"
+     },
+     {
+      "value": "Disappointed",
+      "text": "Disappointed"
+     },
+     {
+      "value": "Dizzy",
+      "text": "Dizzy"
+     },
+     {
+      "value": "Down",
+      "text": "Down"
+     },
+     {
+      "value": "Evil",
+      "text": "Evil"
+     },
+     {
+      "value": "Hurt",
+      "text": "Hurt"
+     },
+     {
+      "value": "Knocked out",
+      "text": "Knocked out"
+     },
+     {
+      "value": "Love",
+      "text": "Love"
+     },
+     {
+      "value": "Middle left",
+      "text": "Middle left"
+     },
+     {
+      "value": "Middle right",
+      "text": "Middle right"
+     },
+     {
+      "value": "Neutral",
+      "text": "Neutral"
+     },
+     {
+      "value": "Nuclear",
+      "text": "Nuclear"
+     },
+     {
+      "value": "Pinch left",
+      "text": "Pinch left"
+     },
+     {
+      "value": "Pinch middle",
+      "text": "Pinch middle"
+     },
+     {
+      "value": "Pinch right",
+      "text": "Pinch right"
+     },
+     {
+      "value": "Sleeping",
+      "text": "Sleeping"
+     },
+     {
+      "value": "Tear",
+      "text": "Tear"
+     },
+     {
+      "value": "Tired left",
+      "text": "Tired left"
+     },
+     {
+      "value": "Tired middle",
+      "text": "Tired middle"
+     },
+     {
+      "value": "Tired right",
+      "text": "Tired right"
+     },
+     {
+      "value": "Toxic",
+      "text": "Toxic"
+     },
+     {
+      "value": "Up",
+      "text": "Up"
+     },
+     {
+      "value": "Winking",
+      "text": "Winking"
+     },
+     {
+      "value": "Accept",
+      "text": "Accept"
+     },
+     {
+      "value": "Backward",
+      "text": "Backward"
+     },
+     {
+      "value": "Decline",
+      "text": "Decline"
+     },
+     {
+      "value": "Forward",
+      "text": "Forward"
+     },
+     {
+      "value": "Left",
+      "text": "Left"
+     },
+     {
+      "value": "No go",
+      "text": "No go"
+     },
+     {
+      "value": "Question mark",
+      "text": "Question mark"
+     },
+     {
+      "value": "Right",
+      "text": "Right"
+     },
+     {
+      "value": "Stop 1",
+      "text": "Stop 1"
+     },
+     {
+      "value": "Stop 2",
+      "text": "Stop 2"
+     },
+     {
+      "value": "Thumbs down",
+      "text": "Thumbs down"
+     },
+     {
+      "value": "Thumbs up",
+      "text": "Thumbs up"
+     },
+     {
+      "value": "Warning",
+      "text": "Warning"
+     },
+     {
+      "value": "Color sensor",
+      "text": "Color sensor"
+     },
+     {
+      "value": "EV3 icon",
+      "text": "EV3 icon"
+     },
+     {
+      "value": "EV3",
+      "text": "EV3"
+     },
+     {
+      "value": "Gyro sensor",
+      "text": "Gyro sensor"
+     },
+     {
+      "value": "IR beacon",
+      "text": "IR beacon"
+     },
+     {
+      "value": "IR sensor",
+      "text": "IR sensor"
+     },
+     {
+      "value": "LEGO",
+      "text": "LEGO"
+     },
+     {
+      "value": "Large motor",
+      "text": "Large motor"
+     },
+     {
+      "value": "MINDSTORMS",
+      "text": "MINDSTORMS"
+     },
+     {
+      "value": "Medium motor",
+      "text": "Medium motor"
+     },
+     {
+      "value": "Sound sensor",
+      "text": "Sound sensor"
+     },
+     {
+      "value": "Temp sensor",
+      "text": "Temp sensor"
+     },
+     {
+      "value": "Touch sensor",
+      "text": "Touch sensor"
+     },
+     {
+      "value": "US sensor",
+      "text": "US sensor"
+     },
+     {
+      "value": "Bomb",
+      "text": "Bomb"
+     },
+     {
+      "value": "Boom",
+      "text": "Boom"
+     },
+     {
+      "value": "Fire",
+      "text": "Fire"
+     },
+     {
+      "value": "Flowers",
+      "text": "Flowers"
+     },
+     {
+      "value": "Forest",
+      "text": "Forest"
+     },
+     {
+      "value": "Light off",
+      "text": "Light off"
+     },
+     {
+      "value": "Light on",
+      "text": "Light on"
+     },
+     {
+      "value": "Lightning",
+      "text": "Lightning"
+     },
+     {
+      "value": "Night",
+      "text": "Night"
+     },
+     {
+      "value": "Pirate",
+      "text": "Pirate"
+     },
+     {
+      "value": "Snow",
+      "text": "Snow"
+     },
+     {
+      "value": "Target",
+      "text": "Target"
+     },
+     {
+      "value": "Bar 0",
+      "text": "Bar 0"
+     },
+     {
+      "value": "Bar 1",
+      "text": "Bar 1"
+     },
+     {
+      "value": "Bar 2",
+      "text": "Bar 2"
+     },
+     {
+      "value": "Bar 3",
+      "text": "Bar 3"
+     },
+     {
+      "value": "Bar 4",
+      "text": "Bar 4"
+     },
+     {
+      "value": "Dial 0",
+      "text": "Dial 0"
+     },
+     {
+      "value": "Dial 1",
+      "text": "Dial 1"
+     },
+     {
+      "value": "Dial 2",
+      "text": "Dial 2"
+     },
+     {
+      "value": "Dial 3",
+      "text": "Dial 3"
+     },
+     {
+      "value": "Dial 4",
+      "text": "Dial 4"
+     },
+     {
+      "value": "Dots 0",
+      "text": "Dots 0"
+     },
+     {
+      "value": "Dots 1",
+      "text": "Dots 1"
+     },
+     {
+      "value": "Dots 2",
+      "text": "Dots 2"
+     },
+     {
+      "value": "Dots 3",
+      "text": "Dots 3"
+     },
+     {
+      "value": "Hourglass 0",
+      "text": "Hourglass 0"
+     },
+     {
+      "value": "Hourglass 1",
+      "text": "Hourglass 1"
+     },
+     {
+      "value": "Hourglass 2",
+      "text": "Hourglass 2"
+     },
+     {
+      "value": "Timer 0",
+      "text": "Timer 0"
+     },
+     {
+      "value": "Timer 1",
+      "text": "Timer 1"
+     },
+     {
+      "value": "Timer 2",
+      "text": "Timer 2"
+     },
+     {
+      "value": "Timer 3",
+      "text": "Timer 3"
+     },
+     {
+      "value": "Timer 4",
+      "text": "Timer 4"
+     },
+     {
+      "value": "Water level 0",
+      "text": "Water level 0"
+     },
+     {
+      "value": "Water level 1",
+      "text": "Water level 1"
+     },
+     {
+      "value": "Water level 2",
+      "text": "Water level 2"
+     },
+     {
+      "value": "Water level 3",
+      "text": "Water level 3"
+     }
+    ]
+   }
+  }
+ },
+ "ev3display_displayImageForTime": {
+  "shape": "command",
+  "label": "display [IMAGE] for [DURATION] seconds",
+  "args": {
+   "IMAGE": {
+    "default": "Neutral",
+    "kind": "field",
+    "values": [
+     {
+      "value": "Big smile",
+      "text": "Big smile"
+     },
+     {
+      "value": "Heart large",
+      "text": "Heart large"
+     },
+     {
+      "value": "Heart small",
+      "text": "Heart small"
+     },
+     {
+      "value": "Mouth 1 open",
+      "text": "Mouth 1 open"
+     },
+     {
+      "value": "Mouth 1 shut",
+      "text": "Mouth 1 shut"
+     },
+     {
+      "value": "Mouth 2 open",
+      "text": "Mouth 2 open"
+     },
+     {
+      "value": "Mouth 2 shut",
+      "text": "Mouth 2 shut"
+     },
+     {
+      "value": "Sad",
+      "text": "Sad"
+     },
+     {
+      "value": "Sick",
+      "text": "Sick"
+     },
+     {
+      "value": "Smile",
+      "text": "Smile"
+     },
+     {
+      "value": "Swearing",
+      "text": "Swearing"
+     },
+     {
+      "value": "Talking",
+      "text": "Talking"
+     },
+     {
+      "value": "Wink",
+      "text": "Wink"
+     },
+     {
+      "value": "ZZZ",
+      "text": "ZZZ"
+     },
+     {
+      "value": "Angry",
+      "text": "Angry"
+     },
+     {
+      "value": "Awake",
+      "text": "Awake"
+     },
+     {
+      "value": "Black eye",
+      "text": "Black eye"
+     },
+     {
+      "value": "Bottom left",
+      "text": "Bottom left"
+     },
+     {
+      "value": "Bottom right",
+      "text": "Bottom right"
+     },
+     {
+      "value": "Crazy 1",
+      "text": "Crazy 1"
+     },
+     {
+      "value": "Crazy 2",
+      "text": "Crazy 2"
+     },
+     {
+      "value": "Disappointed",
+      "text": "Disappointed"
+     },
+     {
+      "value": "Dizzy",
+      "text": "Dizzy"
+     },
+     {
+      "value": "Down",
+      "text": "Down"
+     },
+     {
+      "value": "Evil",
+      "text": "Evil"
+     },
+     {
+      "value": "Hurt",
+      "text": "Hurt"
+     },
+     {
+      "value": "Knocked out",
+      "text": "Knocked out"
+     },
+     {
+      "value": "Love",
+      "text": "Love"
+     },
+     {
+      "value": "Middle left",
+      "text": "Middle left"
+     },
+     {
+      "value": "Middle right",
+      "text": "Middle right"
+     },
+     {
+      "value": "Neutral",
+      "text": "Neutral"
+     },
+     {
+      "value": "Nuclear",
+      "text": "Nuclear"
+     },
+     {
+      "value": "Pinch left",
+      "text": "Pinch left"
+     },
+     {
+      "value": "Pinch middle",
+      "text": "Pinch middle"
+     },
+     {
+      "value": "Pinch right",
+      "text": "Pinch right"
+     },
+     {
+      "value": "Sleeping",
+      "text": "Sleeping"
+     },
+     {
+      "value": "Tear",
+      "text": "Tear"
+     },
+     {
+      "value": "Tired left",
+      "text": "Tired left"
+     },
+     {
+      "value": "Tired middle",
+      "text": "Tired middle"
+     },
+     {
+      "value": "Tired right",
+      "text": "Tired right"
+     },
+     {
+      "value": "Toxic",
+      "text": "Toxic"
+     },
+     {
+      "value": "Up",
+      "text": "Up"
+     },
+     {
+      "value": "Winking",
+      "text": "Winking"
+     },
+     {
+      "value": "Accept",
+      "text": "Accept"
+     },
+     {
+      "value": "Backward",
+      "text": "Backward"
+     },
+     {
+      "value": "Decline",
+      "text": "Decline"
+     },
+     {
+      "value": "Forward",
+      "text": "Forward"
+     },
+     {
+      "value": "Left",
+      "text": "Left"
+     },
+     {
+      "value": "No go",
+      "text": "No go"
+     },
+     {
+      "value": "Question mark",
+      "text": "Question mark"
+     },
+     {
+      "value": "Right",
+      "text": "Right"
+     },
+     {
+      "value": "Stop 1",
+      "text": "Stop 1"
+     },
+     {
+      "value": "Stop 2",
+      "text": "Stop 2"
+     },
+     {
+      "value": "Thumbs down",
+      "text": "Thumbs down"
+     },
+     {
+      "value": "Thumbs up",
+      "text": "Thumbs up"
+     },
+     {
+      "value": "Warning",
+      "text": "Warning"
+     },
+     {
+      "value": "Color sensor",
+      "text": "Color sensor"
+     },
+     {
+      "value": "EV3 icon",
+      "text": "EV3 icon"
+     },
+     {
+      "value": "EV3",
+      "text": "EV3"
+     },
+     {
+      "value": "Gyro sensor",
+      "text": "Gyro sensor"
+     },
+     {
+      "value": "IR beacon",
+      "text": "IR beacon"
+     },
+     {
+      "value": "IR sensor",
+      "text": "IR sensor"
+     },
+     {
+      "value": "LEGO",
+      "text": "LEGO"
+     },
+     {
+      "value": "Large motor",
+      "text": "Large motor"
+     },
+     {
+      "value": "MINDSTORMS",
+      "text": "MINDSTORMS"
+     },
+     {
+      "value": "Medium motor",
+      "text": "Medium motor"
+     },
+     {
+      "value": "Sound sensor",
+      "text": "Sound sensor"
+     },
+     {
+      "value": "Temp sensor",
+      "text": "Temp sensor"
+     },
+     {
+      "value": "Touch sensor",
+      "text": "Touch sensor"
+     },
+     {
+      "value": "US sensor",
+      "text": "US sensor"
+     },
+     {
+      "value": "Bomb",
+      "text": "Bomb"
+     },
+     {
+      "value": "Boom",
+      "text": "Boom"
+     },
+     {
+      "value": "Fire",
+      "text": "Fire"
+     },
+     {
+      "value": "Flowers",
+      "text": "Flowers"
+     },
+     {
+      "value": "Forest",
+      "text": "Forest"
+     },
+     {
+      "value": "Light off",
+      "text": "Light off"
+     },
+     {
+      "value": "Light on",
+      "text": "Light on"
+     },
+     {
+      "value": "Lightning",
+      "text": "Lightning"
+     },
+     {
+      "value": "Night",
+      "text": "Night"
+     },
+     {
+      "value": "Pirate",
+      "text": "Pirate"
+     },
+     {
+      "value": "Snow",
+      "text": "Snow"
+     },
+     {
+      "value": "Target",
+      "text": "Target"
+     },
+     {
+      "value": "Bar 0",
+      "text": "Bar 0"
+     },
+     {
+      "value": "Bar 1",
+      "text": "Bar 1"
+     },
+     {
+      "value": "Bar 2",
+      "text": "Bar 2"
+     },
+     {
+      "value": "Bar 3",
+      "text": "Bar 3"
+     },
+     {
+      "value": "Bar 4",
+      "text": "Bar 4"
+     },
+     {
+      "value": "Dial 0",
+      "text": "Dial 0"
+     },
+     {
+      "value": "Dial 1",
+      "text": "Dial 1"
+     },
+     {
+      "value": "Dial 2",
+      "text": "Dial 2"
+     },
+     {
+      "value": "Dial 3",
+      "text": "Dial 3"
+     },
+     {
+      "value": "Dial 4",
+      "text": "Dial 4"
+     },
+     {
+      "value": "Dots 0",
+      "text": "Dots 0"
+     },
+     {
+      "value": "Dots 1",
+      "text": "Dots 1"
+     },
+     {
+      "value": "Dots 2",
+      "text": "Dots 2"
+     },
+     {
+      "value": "Dots 3",
+      "text": "Dots 3"
+     },
+     {
+      "value": "Hourglass 0",
+      "text": "Hourglass 0"
+     },
+     {
+      "value": "Hourglass 1",
+      "text": "Hourglass 1"
+     },
+     {
+      "value": "Hourglass 2",
+      "text": "Hourglass 2"
+     },
+     {
+      "value": "Timer 0",
+      "text": "Timer 0"
+     },
+     {
+      "value": "Timer 1",
+      "text": "Timer 1"
+     },
+     {
+      "value": "Timer 2",
+      "text": "Timer 2"
+     },
+     {
+      "value": "Timer 3",
+      "text": "Timer 3"
+     },
+     {
+      "value": "Timer 4",
+      "text": "Timer 4"
+     },
+     {
+      "value": "Water level 0",
+      "text": "Water level 0"
+     },
+     {
+      "value": "Water level 1",
+      "text": "Water level 1"
+     },
+     {
+      "value": "Water level 2",
+      "text": "Water level 2"
+     },
+     {
+      "value": "Water level 3",
+      "text": "Water level 3"
+     }
+    ]
+   },
+   "DURATION": {
+    "default": "2",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3display_displayText": {
+  "shape": "command",
+  "label": "write [TEXT] at line [LINE]",
+  "args": {
+   "TEXT": {
+    "default": "EV3",
+    "kind": "text"
+   },
+   "LINE": {
+    "default": "1",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3display_displayTextWithFont": {
+  "shape": "command",
+  "label": "write [TEXT] at [X], [Y] with font [OPTION]",
+  "args": {
+   "TEXT": {
+    "default": "EV3",
+    "kind": "text"
+   },
+   "X": {
+    "default": "1",
+    "kind": "number"
+   },
+   "Y": {
+    "default": "1",
+    "kind": "number"
+   },
+   "OPTION": {
+    "default": "0,0",
+    "kind": "field",
+    "values": [
+     {
+      "value": "0,0",
+      "text": "normal black"
+     },
+     {
+      "value": "1,0",
+      "text": "bold black"
+     },
+     {
+      "value": "2,0",
+      "text": "large black"
+     },
+     {
+      "value": "0,1",
+      "text": "normal white"
+     },
+     {
+      "value": "1,1",
+      "text": "bold white"
+     },
+     {
+      "value": "2,1",
+      "text": "large white"
+     }
+    ]
+   }
+  }
+ },
+ "ev3display_setStatusLight": {
+  "shape": "command",
+  "label": "set status light to [OPTION]",
+  "args": {
+   "OPTION": {
+    "default": "1",
+    "kind": "field",
+    "values": [
+     {
+      "value": "0",
+      "text": "off"
+     },
+     {
+      "value": "1",
+      "text": "green"
+     },
+     {
+      "value": "2",
+      "text": "red"
+     },
+     {
+      "value": "3",
+      "text": "orange"
+     },
+     {
+      "value": "4",
+      "text": "green pulse"
+     },
+     {
+      "value": "5",
+      "text": "red pulse"
+     },
+     {
+      "value": "6",
+      "text": "orange pulse"
+     }
+    ]
+   }
+  }
+ },
+ "ev3events_whenCondition": {
+  "shape": "hat",
+  "label": "when [CONDITION]",
+  "args": {
+   "CONDITION": {
+    "kind": "boolean"
+   }
+  }
+ },
+ "ev3events_whenEV3BrickButtonPressed": {
+  "shape": "hat",
+  "label": "when [BUTTON] button [EVENT]",
+  "args": {
+   "BUTTON": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3events_menu_button",
+    "field": "button",
+    "values": [
+     {
+      "value": "0",
+      "text": "no"
+     },
+     {
+      "value": "1",
+      "text": "left"
+     },
+     {
+      "value": "2",
+      "text": "center"
+     },
+     {
+      "value": "3",
+      "text": "right"
+     },
+     {
+      "value": "4",
+      "text": "up"
+     },
+     {
+      "value": "5",
+      "text": "down"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "1",
+    "kind": "field",
+    "values": [
+     {
+      "value": "1",
+      "text": "pressed"
+     },
+     {
+      "value": "0",
+      "text": "released"
+     }
+    ]
+   }
+  }
+ },
+ "ev3events_whenEV3ColorSensorColor": {
+  "shape": "hat",
+  "label": "[PORT] when color is [EVENT]",
+  "args": {
+   "PORT": {
+    "default": "3",
+    "kind": "menu",
+    "shadow": "ev3events_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "5",
+    "kind": "menu",
+    "shadow": "ev3events_menu_colorEvent",
+    "field": "colorEvent",
+    "values": [
+     {
+      "value": "0",
+      "text": "NoColor"
+     },
+     {
+      "value": "1",
+      "text": "Black"
+     },
+     {
+      "value": "2",
+      "text": "Blue"
+     },
+     {
+      "value": "3",
+      "text": "Green"
+     },
+     {
+      "value": "4",
+      "text": "Yellow"
+     },
+     {
+      "value": "5",
+      "text": "Red"
+     },
+     {
+      "value": "6",
+      "text": "White"
+     },
+     {
+      "value": "7",
+      "text": "Brown"
+     },
+     {
+      "value": "-1",
+      "text": "changed"
+     }
+    ]
+   }
+  }
+ },
+ "ev3events_whenEV3GyroSensorAngle": {
+  "shape": "hat",
+  "label": "[PORT] when angle is [EVENT] [VALUE] °",
+  "args": {
+   "PORT": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3events_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "4",
+      "text": "less than (<)"
+     },
+     {
+      "value": "2",
+      "text": "greater than (>)"
+     },
+     {
+      "value": "0",
+      "text": "exactly (=)"
+     },
+     {
+      "value": "-1",
+      "text": "changed more than"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "45",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3events_whenEV3InfraredBeaconButtonPressed": {
+  "shape": "hat",
+  "label": "[PORT] when beacon [CHANNEL] [EVENT]",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3events_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "CHANNEL": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3events_menu_irChannel",
+    "field": "irChannel",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "1,5,6,10",
+    "kind": "field",
+    "values": [
+     {
+      "value": "1,5,6,10",
+      "text": "top left button pressed"
+     },
+     {
+      "value": "2,7,8,10",
+      "text": "bottom left button pressed"
+     },
+     {
+      "value": "0,3,4,9,11",
+      "text": "no left buttons pressed"
+     },
+     {
+      "value": "3,5,7,11",
+      "text": "top right button pressed"
+     },
+     {
+      "value": "4,6,8,11",
+      "text": "bottom right button pressed"
+     },
+     {
+      "value": "0,1,2,9,10",
+      "text": "no right buttons pressed"
+     },
+     {
+      "value": "9",
+      "text": "beacon active"
+     }
+    ]
+   }
+  }
+ },
+ "ev3events_whenEV3InfraredSensorProximity": {
+  "shape": "hat",
+  "label": "[PORT] when proximity is [EVENT] [VALUE] %",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3events_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "4",
+      "text": "less than (<)"
+     },
+     {
+      "value": "2",
+      "text": "greater than (>)"
+     },
+     {
+      "value": "0",
+      "text": "exactly (=)"
+     },
+     {
+      "value": "-1",
+      "text": "changed more than"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "15",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3events_whenEV3TouchSensorPressed": {
+  "shape": "hat",
+  "label": "[PORT] when [EVENT]",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3events_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "1",
+    "kind": "field",
+    "values": [
+     {
+      "value": "1",
+      "text": "pressed"
+     },
+     {
+      "value": "0",
+      "text": "released"
+     }
+    ]
+   }
+  }
+ },
+ "ev3events_whenEV3UltrasonicSensorDistance": {
+  "shape": "hat",
+  "label": "[PORT] when distance is [EVENT] [VALUE] [UNIT]",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3events_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "4",
+      "text": "less than (<)"
+     },
+     {
+      "value": "2",
+      "text": "greater than (>)"
+     },
+     {
+      "value": "0",
+      "text": "exactly (=)"
+     },
+     {
+      "value": "-1",
+      "text": "changed more than"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "15",
+    "kind": "number"
+   },
+   "UNIT": {
+    "default": "cm",
+    "kind": "field",
+    "values": [
+     {
+      "value": "cm",
+      "text": "cm"
+     },
+     {
+      "value": "inches",
+      "text": "inches"
+     }
+    ]
+   }
+  }
+ },
+ "ev3events_whenProgramStarts": {
+  "shape": "hat",
+  "label": "when program starts",
+  "args": {}
+ },
+ "ev3events_whenTimer": {
+  "shape": "hat",
+  "label": "when timer > [VALUE]",
+  "args": {
+   "VALUE": {
+    "default": "10",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3motor_motorReset": {
+  "shape": "command",
+  "label": "[PORT] reset degrees counted",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   }
+  }
+ },
+ "ev3motor_motorSetSpeed": {
+  "shape": "command",
+  "label": "[PORT] set speed to [SPEED] %",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   },
+   "SPEED": {
+    "default": "75",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3motor_motorSetStopAction": {
+  "shape": "command",
+  "label": "[PORT] set motor to [OPTION] at stop",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   },
+   "OPTION": {
+    "default": "1",
+    "kind": "field",
+    "values": [
+     {
+      "value": "1",
+      "text": "hold position"
+     },
+     {
+      "value": "0",
+      "text": "float"
+     }
+    ]
+   }
+  }
+ },
+ "ev3motor_motorStart": {
+  "shape": "command",
+  "label": "[PORT] start motor [DIRECTION]",
+  "args": {
+   "DIRECTION": {
+    "default": "clockwise",
+    "kind": "field",
+    "values": [
+     {
+      "value": "clockwise",
+      "text": "clockwise"
+     },
+     {
+      "value": "counterclockwise",
+      "text": "counterclockwise"
+     }
+    ]
+   },
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   }
+  }
+ },
+ "ev3motor_motorStartPower": {
+  "shape": "command",
+  "label": "[PORT] start motor at [POWER] % power",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   },
+   "POWER": {
+    "default": "100",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3motor_motorStartSpeed": {
+  "shape": "command",
+  "label": "[PORT] start motor at [SPEED] % speed",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   },
+   "SPEED": {
+    "default": "75",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3motor_motorStop": {
+  "shape": "command",
+  "label": "[PORT] stop motor",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   }
+  }
+ },
+ "ev3motor_motorTurnFor": {
+  "shape": "command",
+  "label": "[PORT] run [DIRECTION] for [VALUE] [UNIT]",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   },
+   "DIRECTION": {
+    "default": "clockwise",
+    "kind": "field",
+    "values": [
+     {
+      "value": "clockwise",
+      "text": "clockwise"
+     },
+     {
+      "value": "counterclockwise",
+      "text": "counterclockwise"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "1",
+    "kind": "number"
+   },
+   "UNIT": {
+    "default": "rotations",
+    "kind": "field",
+    "values": [
+     {
+      "value": "rotations",
+      "text": "rotations"
+     },
+     {
+      "value": "degrees",
+      "text": "degrees"
+     },
+     {
+      "value": "seconds",
+      "text": "seconds"
+     }
+    ]
+   }
+  }
+ },
+ "ev3motor_motorTurnForSpeed": {
+  "shape": "command",
+  "label": "[PORT] run for [VALUE] [UNIT] at [SPEED] % speed",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "1",
+    "kind": "number"
+   },
+   "UNIT": {
+    "default": "rotations",
+    "kind": "field",
+    "values": [
+     {
+      "value": "rotations",
+      "text": "rotations"
+     },
+     {
+      "value": "degrees",
+      "text": "degrees"
+     },
+     {
+      "value": "seconds",
+      "text": "seconds"
+     }
+    ]
+   },
+   "SPEED": {
+    "default": "75",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3motor_position": {
+  "shape": "reporter",
+  "label": "[PORT] degrees counted",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   }
+  }
+ },
+ "ev3motor_speed": {
+  "shape": "reporter",
+  "label": "[PORT] speed",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3motor_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   }
+  }
+ },
+ "ev3move_move": {
+  "shape": "command",
+  "label": "move [DIRECTION] for [VALUE] [UNIT]",
+  "args": {
+   "DIRECTION": {
+    "default": "forward",
+    "kind": "field",
+    "values": [
+     {
+      "value": "forward",
+      "text": "forward"
+     },
+     {
+      "value": "back",
+      "text": "backward"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "1",
+    "kind": "number"
+   },
+   "UNIT": {
+    "default": "rotations",
+    "kind": "field",
+    "values": [
+     {
+      "value": "rotations",
+      "text": "rotations"
+     },
+     {
+      "value": "degrees",
+      "text": "degrees"
+     },
+     {
+      "value": "seconds",
+      "text": "seconds"
+     }
+    ]
+   }
+  }
+ },
+ "ev3move_moveDistanceAtSpeed": {
+  "shape": "command",
+  "label": "move for [VALUE] [UNIT] at [LEFT_SPEED][RIGHT_SPEED] % speed",
+  "args": {
+   "VALUE": {
+    "default": "1",
+    "kind": "number"
+   },
+   "UNIT": {
+    "default": "rotations",
+    "kind": "field",
+    "values": [
+     {
+      "value": "rotations",
+      "text": "rotations"
+     },
+     {
+      "value": "degrees",
+      "text": "degrees"
+     },
+     {
+      "value": "seconds",
+      "text": "seconds"
+     }
+    ]
+   },
+   "LEFT_SPEED": {
+    "default": "50",
+    "kind": "number"
+   },
+   "RIGHT_SPEED": {
+    "default": "50",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3move_moveSetStopAction": {
+  "shape": "command",
+  "label": "set movement motors to [OPTION] at stop",
+  "args": {
+   "OPTION": {
+    "default": "1",
+    "kind": "field",
+    "values": [
+     {
+      "value": "1",
+      "text": "hold position"
+     },
+     {
+      "value": "0",
+      "text": "float"
+     }
+    ]
+   }
+  }
+ },
+ "ev3move_movementSpeed": {
+  "shape": "command",
+  "label": "set movement speed to [SPEED] %",
+  "args": {
+   "SPEED": {
+    "default": "50",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3move_setMovementPair": {
+  "shape": "command",
+  "label": "set movement motors to [LEFT_PORT] and [RIGHT_PORT]",
+  "args": {
+   "LEFT_PORT": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3move_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   },
+   "RIGHT_PORT": {
+    "default": "3",
+    "kind": "menu",
+    "shadow": "ev3move_menu_outputPort",
+    "field": "outputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "A"
+     },
+     {
+      "value": "2",
+      "text": "B"
+     },
+     {
+      "value": "3",
+      "text": "C"
+     },
+     {
+      "value": "4",
+      "text": "D"
+     }
+    ]
+   }
+  }
+ },
+ "ev3move_startDualSpeed": {
+  "shape": "command",
+  "label": "start moving at [LEFT_SPEED] [RIGHT_SPEED] % speed",
+  "args": {
+   "LEFT_SPEED": {
+    "default": "50",
+    "kind": "number"
+   },
+   "RIGHT_SPEED": {
+    "default": "50",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3move_startSteer": {
+  "shape": "command",
+  "label": "start moving [STEERING]",
+  "args": {
+   "STEERING": {
+    "default": "0",
+    "kind": "custom",
+    "shadow": "ev3move_rotation-wheel",
+    "field": "field_ev3move_rotation-wheel"
+   }
+  }
+ },
+ "ev3move_startSteerAtSpeed": {
+  "shape": "command",
+  "label": "start moving [STEERING] at [SPEED] % speed",
+  "args": {
+   "STEERING": {
+    "default": "0",
+    "kind": "custom",
+    "shadow": "ev3move_rotation-wheel",
+    "field": "field_ev3move_rotation-wheel"
+   },
+   "SPEED": {
+    "default": "50",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3move_steer": {
+  "shape": "command",
+  "label": "move [STEERING] for [VALUE] [UNIT]",
+  "args": {
+   "STEERING": {
+    "default": "0",
+    "kind": "custom",
+    "shadow": "ev3move_rotation-wheel",
+    "field": "field_ev3move_rotation-wheel"
+   },
+   "VALUE": {
+    "default": "1",
+    "kind": "number"
+   },
+   "UNIT": {
+    "default": "rotations",
+    "kind": "field",
+    "values": [
+     {
+      "value": "rotations",
+      "text": "rotations"
+     },
+     {
+      "value": "degrees",
+      "text": "degrees"
+     },
+     {
+      "value": "seconds",
+      "text": "seconds"
+     }
+    ]
+   }
+  }
+ },
+ "ev3move_steerDistanceAtSpeed": {
+  "shape": "command",
+  "label": "move [STEERING] for [VALUE] [UNIT] at [SPEED] % speed",
+  "args": {
+   "STEERING": {
+    "default": "0",
+    "kind": "custom",
+    "shadow": "ev3move_rotation-wheel",
+    "field": "field_ev3move_rotation-wheel"
+   },
+   "VALUE": {
+    "default": "1",
+    "kind": "number"
+   },
+   "UNIT": {
+    "default": "rotations",
+    "kind": "field",
+    "values": [
+     {
+      "value": "rotations",
+      "text": "rotations"
+     },
+     {
+      "value": "degrees",
+      "text": "degrees"
+     },
+     {
+      "value": "seconds",
+      "text": "seconds"
+     }
+    ]
+   },
+   "SPEED": {
+    "default": "50",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3move_stopMove": {
+  "shape": "command",
+  "label": "stop moving",
+  "args": {}
+ },
+ "ev3sensors_calibrateEV3ColorSensorReflected": {
+  "shape": "command",
+  "label": "calibrate reflected light intensity [OPTION] to [VALUE]",
+  "args": {
+   "OPTION": {
+    "default": "min",
+    "kind": "field",
+    "values": [
+     {
+      "value": "min",
+      "text": "minimum"
+     },
+     {
+      "value": "max",
+      "text": "maximum"
+     }
+    ]
+   },
+   "VALUE": {
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sensors_getEV3BrickButton": {
+  "shape": "reporter",
+  "label": "button",
+  "args": {}
+ },
+ "ev3sensors_getEV3ColorSensorAmbient": {
+  "shape": "reporter",
+  "label": "[PORT] ambient light intensity",
+  "args": {
+   "PORT": {
+    "default": "3",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_getEV3ColorSensorColor": {
+  "shape": "reporter",
+  "label": "[PORT] color",
+  "args": {
+   "PORT": {
+    "default": "3",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_getEV3ColorSensorReflected": {
+  "shape": "reporter",
+  "label": "[PORT] reflected light intensity",
+  "args": {
+   "PORT": {
+    "default": "3",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_getEV3GyroSensorAngle": {
+  "shape": "reporter",
+  "label": "[PORT] angle",
+  "args": {
+   "PORT": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_getEV3GyroSensorRate": {
+  "shape": "reporter",
+  "label": "[PORT] angular velocity",
+  "args": {
+   "PORT": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_getEV3InfraredBeaconButtons": {
+  "shape": "reporter",
+  "label": "[PORT] beacon [CHANNEL] buttons pressed",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "CHANNEL": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_irChannel",
+    "field": "irChannel",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_getEV3InfraredBeaconHeading": {
+  "shape": "reporter",
+  "label": "[PORT] heading to beacon [CHANNEL]",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "CHANNEL": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_irChannel",
+    "field": "irChannel",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_getEV3InfraredBeaconProximity": {
+  "shape": "reporter",
+  "label": "[PORT] proximity to beacon [CHANNEL]",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "CHANNEL": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_irChannel",
+    "field": "irChannel",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_getEV3InfraredSensorProximity": {
+  "shape": "reporter",
+  "label": "[PORT] proximity",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_getEV3UltrasonicSensorDistance": {
+  "shape": "reporter",
+  "label": "[PORT] distance in [UNIT]",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "UNIT": {
+    "default": "cm",
+    "kind": "field",
+    "values": [
+     {
+      "value": "cm",
+      "text": "cm"
+     },
+     {
+      "value": "inches",
+      "text": "inches"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_isEV3BrickButtonPressed": {
+  "shape": "boolean",
+  "label": "is [BUTTON] button pressed?",
+  "args": {
+   "BUTTON": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_button",
+    "field": "button",
+    "values": [
+     {
+      "value": "0",
+      "text": "no"
+     },
+     {
+      "value": "1",
+      "text": "left"
+     },
+     {
+      "value": "2",
+      "text": "center"
+     },
+     {
+      "value": "3",
+      "text": "right"
+     },
+     {
+      "value": "4",
+      "text": "up"
+     },
+     {
+      "value": "5",
+      "text": "down"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_isEV3ColorSensorAmbient": {
+  "shape": "boolean",
+  "label": "[PORT] is ambient light intensity [COMPARATOR] [VALUE]%?",
+  "args": {
+   "PORT": {
+    "default": "3",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "COMPARATOR": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "0",
+      "text": "="
+     },
+     {
+      "value": "2",
+      "text": ">"
+     },
+     {
+      "value": "4",
+      "text": "<"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "50",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sensors_isEV3ColorSensorColor": {
+  "shape": "boolean",
+  "label": "[PORT] is color [VALUE]?",
+  "args": {
+   "PORT": {
+    "default": "3",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "5",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_color",
+    "field": "color",
+    "values": [
+     {
+      "value": "0",
+      "text": "NoColor"
+     },
+     {
+      "value": "1",
+      "text": "Black"
+     },
+     {
+      "value": "2",
+      "text": "Blue"
+     },
+     {
+      "value": "3",
+      "text": "Green"
+     },
+     {
+      "value": "4",
+      "text": "Yellow"
+     },
+     {
+      "value": "5",
+      "text": "Red"
+     },
+     {
+      "value": "6",
+      "text": "White"
+     },
+     {
+      "value": "7",
+      "text": "Brown"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_isEV3ColorSensorReflected": {
+  "shape": "boolean",
+  "label": "[PORT] is reflected light intensity [COMPARATOR] [VALUE]%?",
+  "args": {
+   "PORT": {
+    "default": "3",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "COMPARATOR": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "0",
+      "text": "="
+     },
+     {
+      "value": "2",
+      "text": ">"
+     },
+     {
+      "value": "4",
+      "text": "<"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "50",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sensors_isEV3GyroAngle": {
+  "shape": "boolean",
+  "label": "[PORT] is angle [COMPARATOR] [VALUE]°?",
+  "args": {
+   "PORT": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "COMPARATOR": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "0",
+      "text": "="
+     },
+     {
+      "value": "2",
+      "text": ">"
+     },
+     {
+      "value": "4",
+      "text": "<"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "45",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sensors_isEV3InfraredBeaconActive": {
+  "shape": "boolean",
+  "label": "[PORT] is beacon [CHANNEL] active?",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "CHANNEL": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_irChannel",
+    "field": "irChannel",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_isEV3InfraredBeaconActiveAnd": {
+  "shape": "boolean",
+  "label": "[PORT] is beacon [CHANNEL] [OPTION] [COMPARATOR] [VALUE] ?",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "CHANNEL": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_irChannel",
+    "field": "irChannel",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "OPTION": {
+    "default": "heading",
+    "kind": "field",
+    "values": [
+     {
+      "value": "heading",
+      "text": "heading"
+     },
+     {
+      "value": "proximity",
+      "text": "proximity"
+     }
+    ]
+   },
+   "COMPARATOR": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "0",
+      "text": "="
+     },
+     {
+      "value": "2",
+      "text": ">"
+     },
+     {
+      "value": "4",
+      "text": "<"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "10",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sensors_isEV3InfraredBeaconButtonPressed": {
+  "shape": "boolean",
+  "label": "[PORT] is beacon [CHANNEL] [BUTTON] pressed?",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "CHANNEL": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_irChannel",
+    "field": "irChannel",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "BUTTON": {
+    "default": "0",
+    "kind": "field",
+    "values": [
+     {
+      "value": "0",
+      "text": "no buttons"
+     },
+     {
+      "value": "1,5,6,10",
+      "text": "top left button"
+     },
+     {
+      "value": "2,7,8,10",
+      "text": "bottom left button"
+     },
+     {
+      "value": "3,5,7,11",
+      "text": "top right button"
+     },
+     {
+      "value": "4,6,8,11",
+      "text": "bottom right button"
+     },
+     {
+      "value": "9",
+      "text": "beacon button"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_isEV3InfraredSensorProximity": {
+  "shape": "boolean",
+  "label": "[PORT] is proximity [COMPARATOR] [VALUE]%?",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "COMPARATOR": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "0",
+      "text": "="
+     },
+     {
+      "value": "2",
+      "text": ">"
+     },
+     {
+      "value": "4",
+      "text": "<"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "15",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sensors_isEV3TouchSensorPressed": {
+  "shape": "boolean",
+  "label": "[PORT] is pressed?",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_isEV3UltrasonicSensorDistance": {
+  "shape": "boolean",
+  "label": "[PORT] is distance [COMPARATOR] [VALUE][UNIT]?",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "COMPARATOR": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "0",
+      "text": "="
+     },
+     {
+      "value": "2",
+      "text": ">"
+     },
+     {
+      "value": "4",
+      "text": "<"
+     }
+    ]
+   },
+   "UNIT": {
+    "default": "cm",
+    "kind": "field",
+    "values": [
+     {
+      "value": "cm",
+      "text": "cm"
+     },
+     {
+      "value": "inches",
+      "text": "inches"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "15",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sensors_resetEV3ColorSensorReflected": {
+  "shape": "command",
+  "label": "reset reflected light intensity calibration",
+  "args": {}
+ },
+ "ev3sensors_resetEV3GyroSensorAngle": {
+  "shape": "command",
+  "label": "[PORT] reset angle",
+  "args": {
+   "PORT": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_resetTimer": {
+  "shape": "command",
+  "label": "reset timer",
+  "args": {}
+ },
+ "ev3sensors_timer": {
+  "shape": "reporter",
+  "label": "timer",
+  "args": {}
+ },
+ "ev3sensors_waitEV3BrickButton": {
+  "shape": "command",
+  "label": "wait until [BUTTON] button is [EVENT]",
+  "args": {
+   "BUTTON": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_button",
+    "field": "button",
+    "values": [
+     {
+      "value": "0",
+      "text": "no"
+     },
+     {
+      "value": "1",
+      "text": "left"
+     },
+     {
+      "value": "2",
+      "text": "center"
+     },
+     {
+      "value": "3",
+      "text": "right"
+     },
+     {
+      "value": "4",
+      "text": "up"
+     },
+     {
+      "value": "5",
+      "text": "down"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "1",
+    "kind": "field",
+    "values": [
+     {
+      "value": "1",
+      "text": "pressed"
+     },
+     {
+      "value": "0",
+      "text": "released"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_waitEV3ColorSensorColor": {
+  "shape": "command",
+  "label": "[PORT] wait until color is [EVENT]",
+  "args": {
+   "PORT": {
+    "default": "3",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "5",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_colorEvent",
+    "field": "colorEvent",
+    "values": [
+     {
+      "value": "0",
+      "text": "NoColor"
+     },
+     {
+      "value": "1",
+      "text": "Black"
+     },
+     {
+      "value": "2",
+      "text": "Blue"
+     },
+     {
+      "value": "3",
+      "text": "Green"
+     },
+     {
+      "value": "4",
+      "text": "Yellow"
+     },
+     {
+      "value": "5",
+      "text": "Red"
+     },
+     {
+      "value": "6",
+      "text": "White"
+     },
+     {
+      "value": "7",
+      "text": "Brown"
+     },
+     {
+      "value": "-1",
+      "text": "changed"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_waitEV3GyroSensorAngle": {
+  "shape": "command",
+  "label": "[PORT] wait until angle is [EVENT] [VALUE] °",
+  "args": {
+   "PORT": {
+    "default": "2",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "4",
+      "text": "less than (<)"
+     },
+     {
+      "value": "2",
+      "text": "greater than (>)"
+     },
+     {
+      "value": "0",
+      "text": "exactly (=)"
+     },
+     {
+      "value": "-1",
+      "text": "changed more than"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "45",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sensors_waitEV3InfraredBeaconButton": {
+  "shape": "command",
+  "label": "[PORT] wait until beacon [CHANNEL] [EVENT]",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "CHANNEL": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_irChannel",
+    "field": "irChannel",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "1,5,6,10",
+    "kind": "field",
+    "values": [
+     {
+      "value": "1,5,6,10",
+      "text": "top left button pressed"
+     },
+     {
+      "value": "2,7,8,10",
+      "text": "bottom left button pressed"
+     },
+     {
+      "value": "0,3,4,9,11",
+      "text": "no left buttons pressed"
+     },
+     {
+      "value": "3,5,7,11",
+      "text": "top right button pressed"
+     },
+     {
+      "value": "4,6,8,11",
+      "text": "bottom right button pressed"
+     },
+     {
+      "value": "0,1,2,9,10",
+      "text": "no right buttons pressed"
+     },
+     {
+      "value": "9",
+      "text": "beacon active"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_waitEV3InfraredSensorProximity": {
+  "shape": "command",
+  "label": "[PORT] wait until proximity is [EVENT] [VALUE] %",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "4",
+      "text": "less than (<)"
+     },
+     {
+      "value": "2",
+      "text": "greater than (>)"
+     },
+     {
+      "value": "0",
+      "text": "exactly (=)"
+     },
+     {
+      "value": "-1",
+      "text": "changed more than"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "15",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sensors_waitEV3TouchSensorTouch": {
+  "shape": "command",
+  "label": "[PORT] wait until [EVENT]",
+  "args": {
+   "PORT": {
+    "default": "1",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "1",
+    "kind": "field",
+    "values": [
+     {
+      "value": "1",
+      "text": "pressed"
+     },
+     {
+      "value": "0",
+      "text": "released"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sensors_waitEV3UltrasonicSensorDistance": {
+  "shape": "command",
+  "label": "[PORT] wait until distance is [EVENT] [VALUE] [UNIT]",
+  "args": {
+   "PORT": {
+    "default": "4",
+    "kind": "menu",
+    "shadow": "ev3sensors_menu_inputPort",
+    "field": "inputPort",
+    "values": [
+     {
+      "value": "1",
+      "text": "1"
+     },
+     {
+      "value": "2",
+      "text": "2"
+     },
+     {
+      "value": "3",
+      "text": "3"
+     },
+     {
+      "value": "4",
+      "text": "4"
+     }
+    ]
+   },
+   "EVENT": {
+    "default": "4",
+    "kind": "field",
+    "values": [
+     {
+      "value": "4",
+      "text": "less than (<)"
+     },
+     {
+      "value": "2",
+      "text": "greater than (>)"
+     },
+     {
+      "value": "0",
+      "text": "exactly (=)"
+     },
+     {
+      "value": "-1",
+      "text": "changed more than"
+     }
+    ]
+   },
+   "VALUE": {
+    "default": "15",
+    "kind": "number"
+   },
+   "UNIT": {
+    "default": "cm",
+    "kind": "field",
+    "values": [
+     {
+      "value": "cm",
+      "text": "cm"
+     },
+     {
+      "value": "inches",
+      "text": "inches"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sound_beep": {
+  "shape": "command",
+  "label": "start playing beep [NOTE]",
+  "args": {
+   "NOTE": {
+    "default": "60",
+    "kind": "custom",
+    "shadow": "ev3sound_custom-piano",
+    "field": "field_ev3sound_custom-piano"
+   }
+  }
+ },
+ "ev3sound_beepForTime": {
+  "shape": "command",
+  "label": "play beep [NOTE] for [DURATION] seconds",
+  "args": {
+   "DURATION": {
+    "default": "0.2",
+    "kind": "number"
+   },
+   "NOTE": {
+    "default": "60",
+    "kind": "custom",
+    "shadow": "ev3sound_custom-piano",
+    "field": "field_ev3sound_custom-piano"
+   }
+  }
+ },
+ "ev3sound_playSound": {
+  "shape": "command",
+  "label": "start sound [SOUND]",
+  "args": {
+   "SOUND": {
+    "default": "Hello",
+    "kind": "field",
+    "values": [
+     {
+      "value": "Cat purr",
+      "text": "Cat purr"
+     },
+     {
+      "value": "Dog bark 1",
+      "text": "Dog bark 1"
+     },
+     {
+      "value": "Dog bark 2",
+      "text": "Dog bark 2"
+     },
+     {
+      "value": "Dog growl",
+      "text": "Dog growl"
+     },
+     {
+      "value": "Dog sniff",
+      "text": "Dog sniff"
+     },
+     {
+      "value": "Dog whine",
+      "text": "Dog whine"
+     },
+     {
+      "value": "Elephant call",
+      "text": "Elephant call"
+     },
+     {
+      "value": "Insect buzz 1",
+      "text": "Insect buzz 1"
+     },
+     {
+      "value": "Insect buzz 2",
+      "text": "Insect buzz 2"
+     },
+     {
+      "value": "Insect chirp",
+      "text": "Insect chirp"
+     },
+     {
+      "value": "Snake hiss",
+      "text": "Snake hiss"
+     },
+     {
+      "value": "Snake rattle",
+      "text": "Snake rattle"
+     },
+     {
+      "value": "T-rex roar",
+      "text": "T-rex roar"
+     },
+     {
+      "value": "Black",
+      "text": "Black"
+     },
+     {
+      "value": "Blue",
+      "text": "Blue"
+     },
+     {
+      "value": "Brown",
+      "text": "Brown"
+     },
+     {
+      "value": "Green",
+      "text": "Green"
+     },
+     {
+      "value": "Red",
+      "text": "Red"
+     },
+     {
+      "value": "White",
+      "text": "White"
+     },
+     {
+      "value": "Yellow",
+      "text": "Yellow"
+     },
+     {
+      "value": "Bravo",
+      "text": "Bravo"
+     },
+     {
+      "value": "EV3",
+      "text": "EV3"
+     },
+     {
+      "value": "Fantastic",
+      "text": "Fantastic"
+     },
+     {
+      "value": "Game over",
+      "text": "Game over"
+     },
+     {
+      "value": "Go",
+      "text": "Go"
+     },
+     {
+      "value": "Good job",
+      "text": "Good job"
+     },
+     {
+      "value": "Good",
+      "text": "Good"
+     },
+     {
+      "value": "Goodbye",
+      "text": "Goodbye"
+     },
+     {
+      "value": "Hello",
+      "text": "Hello"
+     },
+     {
+      "value": "Hi",
+      "text": "Hi"
+     },
+     {
+      "value": "LEGO",
+      "text": "LEGO"
+     },
+     {
+      "value": "MINDSTORMS",
+      "text": "MINDSTORMS"
+     },
+     {
+      "value": "Morning",
+      "text": "Morning"
+     },
+     {
+      "value": "No",
+      "text": "No"
+     },
+     {
+      "value": "Okay",
+      "text": "Okay"
+     },
+     {
+      "value": "Okey-dokey",
+      "text": "Okey-dokey"
+     },
+     {
+      "value": "Sorry",
+      "text": "Sorry"
+     },
+     {
+      "value": "Thank you",
+      "text": "Thank you"
+     },
+     {
+      "value": "Yes",
+      "text": "Yes"
+     },
+     {
+      "value": "Boing",
+      "text": "Boing"
+     },
+     {
+      "value": "Boo",
+      "text": "Boo"
+     },
+     {
+      "value": "Cheering",
+      "text": "Cheering"
+     },
+     {
+      "value": "Crunching",
+      "text": "Crunching"
+     },
+     {
+      "value": "Crying",
+      "text": "Crying"
+     },
+     {
+      "value": "Fanfare",
+      "text": "Fanfare"
+     },
+     {
+      "value": "Kung fu",
+      "text": "Kung fu"
+     },
+     {
+      "value": "Laughing 1",
+      "text": "Laughing 1"
+     },
+     {
+      "value": "Laughing 2",
+      "text": "Laughing 2"
+     },
+     {
+      "value": "Magic wand",
+      "text": "Magic wand"
+     },
+     {
+      "value": "Ouch",
+      "text": "Ouch"
+     },
+     {
+      "value": "Shouting",
+      "text": "Shouting"
+     },
+     {
+      "value": "Smack",
+      "text": "Smack"
+     },
+     {
+      "value": "Sneezing",
+      "text": "Sneezing"
+     },
+     {
+      "value": "Snoring",
+      "text": "Snoring"
+     },
+     {
+      "value": "Uh-oh",
+      "text": "Uh-oh"
+     },
+     {
+      "value": "Activate",
+      "text": "Activate"
+     },
+     {
+      "value": "Analyze",
+      "text": "Analyze"
+     },
+     {
+      "value": "Backwards",
+      "text": "Backwards"
+     },
+     {
+      "value": "Color",
+      "text": "Color"
+     },
+     {
+      "value": "Detected",
+      "text": "Detected"
+     },
+     {
+      "value": "Down",
+      "text": "Down"
+     },
+     {
+      "value": "Error alarm",
+      "text": "Error alarm"
+     },
+     {
+      "value": "Error",
+      "text": "Error"
+     },
+     {
+      "value": "Flashing",
+      "text": "Flashing"
+     },
+     {
+      "value": "Forward",
+      "text": "Forward"
+     },
+     {
+      "value": "Left",
+      "text": "Left"
+     },
+     {
+      "value": "Object",
+      "text": "Object"
+     },
+     {
+      "value": "Right",
+      "text": "Right"
+     },
+     {
+      "value": "Searching",
+      "text": "Searching"
+     },
+     {
+      "value": "Start",
+      "text": "Start"
+     },
+     {
+      "value": "Stop",
+      "text": "Stop"
+     },
+     {
+      "value": "Touch",
+      "text": "Touch"
+     },
+     {
+      "value": "Turn",
+      "text": "Turn"
+     },
+     {
+      "value": "Up",
+      "text": "Up"
+     },
+     {
+      "value": "Air release",
+      "text": "Air release"
+     },
+     {
+      "value": "Airbrake",
+      "text": "Airbrake"
+     },
+     {
+      "value": "Backing alert",
+      "text": "Backing alert"
+     },
+     {
+      "value": "Blip 1",
+      "text": "Blip 1"
+     },
+     {
+      "value": "Blip 2",
+      "text": "Blip 2"
+     },
+     {
+      "value": "Blip 3",
+      "text": "Blip 3"
+     },
+     {
+      "value": "Blip 4",
+      "text": "Blip 4"
+     },
+     {
+      "value": "Horn 1",
+      "text": "Horn 1"
+     },
+     {
+      "value": "Horn 2",
+      "text": "Horn 2"
+     },
+     {
+      "value": "Laser",
+      "text": "Laser"
+     },
+     {
+      "value": "Motor idle",
+      "text": "Motor idle"
+     },
+     {
+      "value": "Motor start",
+      "text": "Motor start"
+     },
+     {
+      "value": "Motor stop",
+      "text": "Motor stop"
+     },
+     {
+      "value": "Ratchet",
+      "text": "Ratchet"
+     },
+     {
+      "value": "Sonar",
+      "text": "Sonar"
+     },
+     {
+      "value": "Tick tack",
+      "text": "Tick tack"
+     },
+     {
+      "value": "Walk",
+      "text": "Walk"
+     },
+     {
+      "value": "Arm 1",
+      "text": "Arm 1"
+     },
+     {
+      "value": "Arm 2",
+      "text": "Arm 2"
+     },
+     {
+      "value": "Arm 3",
+      "text": "Arm 3"
+     },
+     {
+      "value": "Arm 4",
+      "text": "Arm 4"
+     },
+     {
+      "value": "Drop load",
+      "text": "Drop load"
+     },
+     {
+      "value": "Lift load",
+      "text": "Lift load"
+     },
+     {
+      "value": "Servo 1",
+      "text": "Servo 1"
+     },
+     {
+      "value": "Servo 2",
+      "text": "Servo 2"
+     },
+     {
+      "value": "Servo 3",
+      "text": "Servo 3"
+     },
+     {
+      "value": "Servo 4",
+      "text": "Servo 4"
+     },
+     {
+      "value": "Slide load",
+      "text": "Slide load"
+     },
+     {
+      "value": "Snap",
+      "text": "Snap"
+     },
+     {
+      "value": "Speed down",
+      "text": "Speed down"
+     },
+     {
+      "value": "Speed idle",
+      "text": "Speed idle"
+     },
+     {
+      "value": "Speed up",
+      "text": "Speed up"
+     },
+     {
+      "value": "Speeding",
+      "text": "Speeding"
+     },
+     {
+      "value": "Zero",
+      "text": "Zero"
+     },
+     {
+      "value": "One",
+      "text": "One"
+     },
+     {
+      "value": "Two",
+      "text": "Two"
+     },
+     {
+      "value": "Three",
+      "text": "Three"
+     },
+     {
+      "value": "Four",
+      "text": "Four"
+     },
+     {
+      "value": "Five",
+      "text": "Five"
+     },
+     {
+      "value": "Six",
+      "text": "Six"
+     },
+     {
+      "value": "Seven",
+      "text": "Seven"
+     },
+     {
+      "value": "Eight",
+      "text": "Eight"
+     },
+     {
+      "value": "Nine",
+      "text": "Nine"
+     },
+     {
+      "value": "Ten",
+      "text": "Ten"
+     },
+     {
+      "value": "Click",
+      "text": "Click"
+     },
+     {
+      "value": "Confirm",
+      "text": "Confirm"
+     },
+     {
+      "value": "Connect",
+      "text": "Connect"
+     },
+     {
+      "value": "Download",
+      "text": "Download"
+     },
+     {
+      "value": "General alert",
+      "text": "General alert"
+     },
+     {
+      "value": "Overpower",
+      "text": "Overpower"
+     },
+     {
+      "value": "Power down",
+      "text": "Power down"
+     },
+     {
+      "value": "Ready",
+      "text": "Ready"
+     },
+     {
+      "value": "Start up",
+      "text": "Start up"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sound_playSoundUntilDone": {
+  "shape": "command",
+  "label": "play sound [SOUND] until done",
+  "args": {
+   "SOUND": {
+    "default": "Hello",
+    "kind": "field",
+    "values": [
+     {
+      "value": "Cat purr",
+      "text": "Cat purr"
+     },
+     {
+      "value": "Dog bark 1",
+      "text": "Dog bark 1"
+     },
+     {
+      "value": "Dog bark 2",
+      "text": "Dog bark 2"
+     },
+     {
+      "value": "Dog growl",
+      "text": "Dog growl"
+     },
+     {
+      "value": "Dog sniff",
+      "text": "Dog sniff"
+     },
+     {
+      "value": "Dog whine",
+      "text": "Dog whine"
+     },
+     {
+      "value": "Elephant call",
+      "text": "Elephant call"
+     },
+     {
+      "value": "Insect buzz 1",
+      "text": "Insect buzz 1"
+     },
+     {
+      "value": "Insect buzz 2",
+      "text": "Insect buzz 2"
+     },
+     {
+      "value": "Insect chirp",
+      "text": "Insect chirp"
+     },
+     {
+      "value": "Snake hiss",
+      "text": "Snake hiss"
+     },
+     {
+      "value": "Snake rattle",
+      "text": "Snake rattle"
+     },
+     {
+      "value": "T-rex roar",
+      "text": "T-rex roar"
+     },
+     {
+      "value": "Black",
+      "text": "Black"
+     },
+     {
+      "value": "Blue",
+      "text": "Blue"
+     },
+     {
+      "value": "Brown",
+      "text": "Brown"
+     },
+     {
+      "value": "Green",
+      "text": "Green"
+     },
+     {
+      "value": "Red",
+      "text": "Red"
+     },
+     {
+      "value": "White",
+      "text": "White"
+     },
+     {
+      "value": "Yellow",
+      "text": "Yellow"
+     },
+     {
+      "value": "Bravo",
+      "text": "Bravo"
+     },
+     {
+      "value": "EV3",
+      "text": "EV3"
+     },
+     {
+      "value": "Fantastic",
+      "text": "Fantastic"
+     },
+     {
+      "value": "Game over",
+      "text": "Game over"
+     },
+     {
+      "value": "Go",
+      "text": "Go"
+     },
+     {
+      "value": "Good job",
+      "text": "Good job"
+     },
+     {
+      "value": "Good",
+      "text": "Good"
+     },
+     {
+      "value": "Goodbye",
+      "text": "Goodbye"
+     },
+     {
+      "value": "Hello",
+      "text": "Hello"
+     },
+     {
+      "value": "Hi",
+      "text": "Hi"
+     },
+     {
+      "value": "LEGO",
+      "text": "LEGO"
+     },
+     {
+      "value": "MINDSTORMS",
+      "text": "MINDSTORMS"
+     },
+     {
+      "value": "Morning",
+      "text": "Morning"
+     },
+     {
+      "value": "No",
+      "text": "No"
+     },
+     {
+      "value": "Okay",
+      "text": "Okay"
+     },
+     {
+      "value": "Okey-dokey",
+      "text": "Okey-dokey"
+     },
+     {
+      "value": "Sorry",
+      "text": "Sorry"
+     },
+     {
+      "value": "Thank you",
+      "text": "Thank you"
+     },
+     {
+      "value": "Yes",
+      "text": "Yes"
+     },
+     {
+      "value": "Boing",
+      "text": "Boing"
+     },
+     {
+      "value": "Boo",
+      "text": "Boo"
+     },
+     {
+      "value": "Cheering",
+      "text": "Cheering"
+     },
+     {
+      "value": "Crunching",
+      "text": "Crunching"
+     },
+     {
+      "value": "Crying",
+      "text": "Crying"
+     },
+     {
+      "value": "Fanfare",
+      "text": "Fanfare"
+     },
+     {
+      "value": "Kung fu",
+      "text": "Kung fu"
+     },
+     {
+      "value": "Laughing 1",
+      "text": "Laughing 1"
+     },
+     {
+      "value": "Laughing 2",
+      "text": "Laughing 2"
+     },
+     {
+      "value": "Magic wand",
+      "text": "Magic wand"
+     },
+     {
+      "value": "Ouch",
+      "text": "Ouch"
+     },
+     {
+      "value": "Shouting",
+      "text": "Shouting"
+     },
+     {
+      "value": "Smack",
+      "text": "Smack"
+     },
+     {
+      "value": "Sneezing",
+      "text": "Sneezing"
+     },
+     {
+      "value": "Snoring",
+      "text": "Snoring"
+     },
+     {
+      "value": "Uh-oh",
+      "text": "Uh-oh"
+     },
+     {
+      "value": "Activate",
+      "text": "Activate"
+     },
+     {
+      "value": "Analyze",
+      "text": "Analyze"
+     },
+     {
+      "value": "Backwards",
+      "text": "Backwards"
+     },
+     {
+      "value": "Color",
+      "text": "Color"
+     },
+     {
+      "value": "Detected",
+      "text": "Detected"
+     },
+     {
+      "value": "Down",
+      "text": "Down"
+     },
+     {
+      "value": "Error alarm",
+      "text": "Error alarm"
+     },
+     {
+      "value": "Error",
+      "text": "Error"
+     },
+     {
+      "value": "Flashing",
+      "text": "Flashing"
+     },
+     {
+      "value": "Forward",
+      "text": "Forward"
+     },
+     {
+      "value": "Left",
+      "text": "Left"
+     },
+     {
+      "value": "Object",
+      "text": "Object"
+     },
+     {
+      "value": "Right",
+      "text": "Right"
+     },
+     {
+      "value": "Searching",
+      "text": "Searching"
+     },
+     {
+      "value": "Start",
+      "text": "Start"
+     },
+     {
+      "value": "Stop",
+      "text": "Stop"
+     },
+     {
+      "value": "Touch",
+      "text": "Touch"
+     },
+     {
+      "value": "Turn",
+      "text": "Turn"
+     },
+     {
+      "value": "Up",
+      "text": "Up"
+     },
+     {
+      "value": "Air release",
+      "text": "Air release"
+     },
+     {
+      "value": "Airbrake",
+      "text": "Airbrake"
+     },
+     {
+      "value": "Backing alert",
+      "text": "Backing alert"
+     },
+     {
+      "value": "Blip 1",
+      "text": "Blip 1"
+     },
+     {
+      "value": "Blip 2",
+      "text": "Blip 2"
+     },
+     {
+      "value": "Blip 3",
+      "text": "Blip 3"
+     },
+     {
+      "value": "Blip 4",
+      "text": "Blip 4"
+     },
+     {
+      "value": "Horn 1",
+      "text": "Horn 1"
+     },
+     {
+      "value": "Horn 2",
+      "text": "Horn 2"
+     },
+     {
+      "value": "Laser",
+      "text": "Laser"
+     },
+     {
+      "value": "Motor idle",
+      "text": "Motor idle"
+     },
+     {
+      "value": "Motor start",
+      "text": "Motor start"
+     },
+     {
+      "value": "Motor stop",
+      "text": "Motor stop"
+     },
+     {
+      "value": "Ratchet",
+      "text": "Ratchet"
+     },
+     {
+      "value": "Sonar",
+      "text": "Sonar"
+     },
+     {
+      "value": "Tick tack",
+      "text": "Tick tack"
+     },
+     {
+      "value": "Walk",
+      "text": "Walk"
+     },
+     {
+      "value": "Arm 1",
+      "text": "Arm 1"
+     },
+     {
+      "value": "Arm 2",
+      "text": "Arm 2"
+     },
+     {
+      "value": "Arm 3",
+      "text": "Arm 3"
+     },
+     {
+      "value": "Arm 4",
+      "text": "Arm 4"
+     },
+     {
+      "value": "Drop load",
+      "text": "Drop load"
+     },
+     {
+      "value": "Lift load",
+      "text": "Lift load"
+     },
+     {
+      "value": "Servo 1",
+      "text": "Servo 1"
+     },
+     {
+      "value": "Servo 2",
+      "text": "Servo 2"
+     },
+     {
+      "value": "Servo 3",
+      "text": "Servo 3"
+     },
+     {
+      "value": "Servo 4",
+      "text": "Servo 4"
+     },
+     {
+      "value": "Slide load",
+      "text": "Slide load"
+     },
+     {
+      "value": "Snap",
+      "text": "Snap"
+     },
+     {
+      "value": "Speed down",
+      "text": "Speed down"
+     },
+     {
+      "value": "Speed idle",
+      "text": "Speed idle"
+     },
+     {
+      "value": "Speed up",
+      "text": "Speed up"
+     },
+     {
+      "value": "Speeding",
+      "text": "Speeding"
+     },
+     {
+      "value": "Zero",
+      "text": "Zero"
+     },
+     {
+      "value": "One",
+      "text": "One"
+     },
+     {
+      "value": "Two",
+      "text": "Two"
+     },
+     {
+      "value": "Three",
+      "text": "Three"
+     },
+     {
+      "value": "Four",
+      "text": "Four"
+     },
+     {
+      "value": "Five",
+      "text": "Five"
+     },
+     {
+      "value": "Six",
+      "text": "Six"
+     },
+     {
+      "value": "Seven",
+      "text": "Seven"
+     },
+     {
+      "value": "Eight",
+      "text": "Eight"
+     },
+     {
+      "value": "Nine",
+      "text": "Nine"
+     },
+     {
+      "value": "Ten",
+      "text": "Ten"
+     },
+     {
+      "value": "Click",
+      "text": "Click"
+     },
+     {
+      "value": "Confirm",
+      "text": "Confirm"
+     },
+     {
+      "value": "Connect",
+      "text": "Connect"
+     },
+     {
+      "value": "Download",
+      "text": "Download"
+     },
+     {
+      "value": "General alert",
+      "text": "General alert"
+     },
+     {
+      "value": "Overpower",
+      "text": "Overpower"
+     },
+     {
+      "value": "Power down",
+      "text": "Power down"
+     },
+     {
+      "value": "Ready",
+      "text": "Ready"
+     },
+     {
+      "value": "Start up",
+      "text": "Start up"
+     }
+    ]
+   }
+  }
+ },
+ "ev3sound_setVolumeTo": {
+  "shape": "command",
+  "label": "set volume to [VOLUME] %",
+  "args": {
+   "VOLUME": {
+    "default": "100",
+    "kind": "number"
+   }
+  }
+ },
+ "ev3sound_stopSound": {
+  "shape": "command",
+  "label": "stop all sounds",
+  "args": {}
+ }
+}

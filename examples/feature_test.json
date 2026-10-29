@@ -1,0 +1,50 @@
+{
+  "name": "Feature Test",
+  "variables": {"laps": 0},
+  "scripts": [
+    [
+      {"op": "whenProgramStarts"},
+      {"op": "setMovementPair", "LEFT_PORT": "B", "RIGHT_PORT": "C"},
+      {"op": "movementSpeed", "SPEED": 40},
+      {"op": "setVolumeTo", "VOLUME": 60},
+      {"op": "displayText", "TEXT": "Ready", "LINE": 1},
+      {"op": "playSoundUntilDone", "SOUND": "Hello"},
+      {"op": "setvariableto", "VARIABLE": "laps", "VALUE": 0},
+      {"op": "repeat", "TIMES": 4, "SUBSTACK": [
+        {"op": "move", "DIRECTION": "forward", "VALUE": 2, "UNIT": "rotations"},
+        {"op": "call", "proccode": "turn %s degrees", "args": [90]},
+        {"op": "changevariableby", "VARIABLE": "laps", "VALUE": 1}
+      ]},
+      {"op": "displayText", "TEXT": {"op": "join", "STRING1": "Laps: ", "STRING2": {"var": "laps"}}, "LINE": 2},
+      {"op": "beepForTime", "NOTE": 72, "DURATION": 0.5},
+      {"op": "broadcast", "BROADCAST_INPUT": "done"}
+    ],
+    [
+      {"op": "define", "proccode": "turn %s degrees", "args": ["deg"]},
+      {"op": "resetEV3GyroSensorAngle", "PORT": 2},
+      {"op": "startSteer", "STEERING": 100},
+      {"op": "wait_until", "CONDITION": {"op": "gt",
+        "OPERAND1": {"op": "getEV3GyroSensorAngle", "PORT": 2},
+        "OPERAND2": {"arg": "deg"}}},
+      {"op": "stopMove"}
+    ],
+    [
+      {"op": "whenEV3TouchSensorPressed", "PORT": 1, "EVENT": "pressed"},
+      {"op": "stopMove"},
+      {"op": "setStatusLight", "OPTION": "red pulse"},
+      {"op": "stop", "STOP_OPTION": "program"}
+    ],
+    [
+      {"op": "whenbroadcastreceived", "BROADCAST_OPTION": "done"},
+      {"op": "forever", "SUBSTACK": [
+        {"op": "if_else",
+         "CONDITION": {"op": "isEV3ColorSensorColor", "PORT": 3, "VALUE": "red"},
+         "SUBSTACK": [{"op": "displayImage", "IMAGE": "Angry"}],
+         "SUBSTACK2": [
+           {"op": "motorTurnFor", "PORT": "A", "DIRECTION": "counterclockwise", "VALUE": 90, "UNIT": "degrees"},
+           {"op": "wait", "DURATION": 0.2}
+         ]}
+      ]}
+    ]
+  ]
+}

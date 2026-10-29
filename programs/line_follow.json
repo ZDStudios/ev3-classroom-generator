@@ -1,0 +1,19 @@
+{
+  "name": "Line Follow",
+  "scripts": [
+    [
+      {"op": "whenProgramStarts"},
+      {"op": "setMovementPair", "LEFT_PORT": "B", "RIGHT_PORT": "C"},
+      {"op": "forever", "SUBSTACK": [
+        {"op": "if_else",
+         "CONDITION": {"op": "isEV3ColorSensorReflected", "PORT": 3, "COMPARATOR": "<", "VALUE": 50},
+         "SUBSTACK": [
+           {"op": "startSteerAtSpeed", "STEERING": 30, "SPEED": 30}
+         ],
+         "SUBSTACK2": [
+           {"op": "startSteerAtSpeed", "STEERING": -30, "SPEED": 30}
+         ]}
+      ]}
+    ]
+  ]
+}
